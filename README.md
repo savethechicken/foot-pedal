@@ -218,6 +218,12 @@ The `.exe` is also built automatically by GitHub Actions whenever a new release 
 
 ---
 
+## Dual-PC version (Pico 2 W)
+
+Want one pedal to control **two computers**, one over USB and one over Bluetooth? For example, mute Discord on a stream PC and push-to-talk in a game on a gaming PC with the same press. Swap the Pico for a **Pico 2 W**, keep the same wiring, and follow the **[Dual-PC Build guide](docs/dual-pc-build.md)**.
+
+---
+
 ## Credits
 
 - Original inspiration: [USB Foot Switch](https://makerworld.com/en/models/2042179-usb-foot-switch#profileId-2203328) on MakerWorld
