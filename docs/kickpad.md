@@ -8,6 +8,8 @@ The original three-pedal pedal is still available and being redesigned separatel
 
 ![KickPad, three printed pedals with the chicken logo on the middle pedal](../images/kickpad/kickpad-top.jpg)
 
+*This is a test build: the springs weren't installed yet, which is why the pedals look uneven.*
+
 **At a glance**
 
 - Fully printed — including the pedal lids, which are a **friction fit**: no heat-set inserts and no screws to attach the pedals
