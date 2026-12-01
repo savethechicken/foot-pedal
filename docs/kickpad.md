@@ -11,7 +11,7 @@ The original three-pedal pedal is still available and being redesigned separatel
 **At a glance**
 
 - Fully printed — including the pedal lids, which are a **friction fit**: no heat-set inserts and no screws to attach the pedals
-- Ribbed pedal surface is there to stop the large flat top from warping while printing (it also gives a bit of grip)
+- The **base** has a ribbed surface to reduce warping while printing — a bigger concern with PETG, but I saw it on early PLA prints too. The pedal lids are smooth
 - Blue MX switches, chosen because you can hear them actuate — useful confirmation when you're not looking at your feet
 - Uses the same compression springs as the original build: **6 or 8** of them. Two per pedal is standard; the middle pedal has four mounting points if you want extra resistance
 - Works with **either** software build: single-PC (CircuitPython) or dual-PC (Arduino, USB + Bluetooth). **Both have been tested.**
@@ -48,7 +48,7 @@ Both paths use the same KickPad body. The pins above are the ones I used — you
 | Organization | — |
 | Description | Fully printed 3-pedal USB + Bluetooth macro foot controller (Pico 2 W), friction-fit pedals |
 | Material | PLA or PETG (both printable). Mine is PLA — I'm waiting on other colors in PETG. The logo version uses 4 colors; the blank lid is single color |
-| Finish | Textured / as-printed, with a ribbed surface to prevent warping |
+| Finish | Textured / as-printed; the base has ribbing to prevent printing warp |
 | License | [CC BY-NC-SA 4.0](../LICENSE-MODELS) (models, photos, docs); [MIT](../LICENSE-CODE) (firmware + app) |
 
 Print and remix freely with credit. No selling files or prints. Remixes must use the same license. This matches the repo's existing license table.
@@ -59,13 +59,13 @@ Print and remix freely with credit. No selling files or prints. Remixes must use
 
 | | Original three-pedal | KickPad |
 |---|---|---|
-| Body | Printed base + separate pedal plates | Fully printed base and ribbed pedal lids. My personal version adds an inlaid logo on the middle pedal and embossed underside text |
+| Body | Printed base + separate pedal plates | Fully printed base with a ribbed surface to reduce printing warp, plus smooth pedal lids. My personal version adds an inlaid logo on the middle pedal and embossed underside text |
 | Pedal attachment | M3 heat-set inserts + M3 screws | **Friction fit** — the pedals push straight into place. No inserts, no screws |
 | Return force | Metal compression springs, 2 per pedal (6 total) | Same springs, **6 or 8 total**: 2 per pedal, with 4 mounting points available on the middle pedal if you want a stiffer feel |
 | Switch type | Cherry MX-style | Blue MX-style, chosen for the audible click on actuation |
 | Switch connection | Direct wiring | 90-degree headers in my build (optional — direct wiring works too) |
 | Ground wiring | Daisy-chained through Wago connectors to one Pico GND pin | Three separate Pico GND pins in my build; daisy-chaining to one GND works too |
-| Pico location | Far-left pedal, USB port out the side | Centre bay of the base, beside the middle switch |
+| Pico location | Far-left pedal, USB port out the side | Center bay of the base, beside the middle switch |
 | Pedal pins | GP18 / GP17 / GP16 | GP28 / GP27 / GP26 in my build (original pins also work) |
 | Firmware edit needed | None | Only if you change pins — see [Firmware](#firmware) |
 | Print files | `3d-print/three-pedal/`, `3d-print/pedals/` | `3d-print/kickpad/` |
@@ -76,9 +76,9 @@ These are choices I made for this build, not requirements. I used 90-degree head
 
 ## Wiring
 
-![Inside the KickPad base: Pico in the centre bay, three switches and the ground wiring](../images/kickpad/kickpad-internals-03.jpg)
+![Inside the KickPad base: Pico in the center bay, three switches and the ground wiring](../images/kickpad/kickpad-internals-03.jpg)
 
-Each pedal has one mechanical switch. In my build, one leg goes to its own Pico pin via a 90-degree header and the other leg goes to a ground pin. Direct wiring works just as well — the Pico isn't fussy about which pins you use. The Pico sits in the centre bay beside the middle switch, which keeps the wiring runs short.
+Each pedal has one mechanical switch. In my build, one leg goes to its own Pico pin via a 90-degree header and the other leg goes to a ground pin. Direct wiring works just as well — the Pico isn't fussy about which pins you use. The Pico sits in the center bay beside the middle switch, which keeps the wiring runs short.
 
 ![Pico 2 W in the KickPad base, showing the 90-degree headers and three separate ground connections](../images/kickpad/kickpad-pico-headers.jpg)
 
@@ -115,7 +115,7 @@ Headers are optional. I used **90-degree headers** so the wires leave the board 
 | Blue MX-style switch | 3 | Chosen for the audible click when the pedal actuates |
 | 3/8" × 3/4" (≈9.5 × 19.1 mm) compression spring | 6 or 8 | Same spring as the original design — see the [spring section](build-notes.md#spring). Two per pedal; the middle pedal has 4 mounting points if you want a stiffer return |
 | Printed pedal lids | 3 | Friction fit — **no heat-set inserts and no screws** attach the pedals |
-| M2 self-tapping screws | up to 4 | Mount the Pico in the centre bay |
+| M2 self-tapping screws | up to 4 | Mount the Pico in the center bay |
 | 90-degree header pins | `TODO: qty` | Optional — I used these so the wires exit sideways; direct wiring is also fine |
 | 22 AWG wire | — | any color |
 | Skid / rubber feet | — | Not fitted yet — still locating the set bought for another project |
@@ -138,7 +138,7 @@ Headers are optional. I used **90-degree headers** so the wires leave the board 
 
 The base footprint is about **270 × 233 mm**, so it needs a bed at least that large to print in one piece. `TODO: split version for smaller beds?`
 
-> The ribbing on the pedal tops is intentional. It breaks up the large flat surface, which would otherwise be prone to warping while printing.
+> The ribbing on the **base** is intentional. It breaks up the large flat surface, which would otherwise be prone to warping while printing — a bigger concern with PETG, but I saw it on early PLA prints too. The pedal lids stay smooth.
 
 | Plate | Contents |
 |---|---|
@@ -150,7 +150,7 @@ The base footprint is about **270 × 233 mm**, so it needs a bed at least that l
 |---|---|---|
 | `../3d-print/kickpad/TODO-blank-lid.3mf` | 1 | Public release: blank lid with **KickPad** on the underside. `TODO: confirm filename` |
 
-### Customising the lid
+### Customizing the lid
 
 The photos on this page show my personal version, with the chicken logo on the middle pedal and **SAVETHECHICKEN** embossed on the underside. That exact project file is private (or kept on its own branch) and is not part of the public release. The published `.3mf` uses a blank lid with **KickPad** in place of the name.
 
@@ -164,7 +164,7 @@ For general print settings that also apply here, see [Print Settings in build no
 
 The pedal lids are a **friction fit**. Unlike the original three-pedal build, there are no heat-set inserts and no screws holding the *pedals* on — the Pico itself is still mounted with M2 screws.
 
-1. **Wire the switches and mount the Pico** as shown in [Wiring](#wiring). The Pico sits in the centre bay beside the middle switch, screwed in with M2 self-tapping screws.
+1. **Wire the switches and mount the Pico** as shown in [Wiring](#wiring). The Pico sits in the center bay beside the middle switch, screwed in with M2 self-tapping screws.
 2. **Insert the springs** — two per pedal (6 total). The middle pedal has four mounting points if you want to add a second pair there (8 total) for a stiffer return.
 3. **Put each pedal straight down onto its springs**, so the springs seat in the designed holes in the lid.
 4. **Push the back of the lid onto the hinge.**
@@ -186,13 +186,13 @@ The blue switches give an audible click when the pedal actuates, so you get conf
 
 ![KickPad internals, finished wiring](../images/kickpad/kickpad-internals-03.jpg)
 
-![KickPad underside, ribbed surface](../images/kickpad/kickpad-underside-01.jpg)
+![KickPad base underside, ribbed surface](../images/kickpad/kickpad-underside-01.jpg)
 
-![KickPad underside, embossed SAVETHECHICKEN lettering](../images/kickpad/kickpad-underside-02.jpg)
+![KickPad base underside, embossed SAVETHECHICKEN lettering](../images/kickpad/kickpad-underside-02.jpg)
 
-![KickPad underside, angled view](../images/kickpad/kickpad-underside-03.jpg)
+![KickPad base underside, angled view](../images/kickpad/kickpad-underside-03.jpg)
 
-In the personal version shown here, the ribbed texture is carried through to the underside along with embossed **SAVETHECHICKEN** lettering, and the middle pedal carries the chicken logo in contrasting filament. The public file uses a blank lid instead — see [Customising the lid](#customising-the-lid).
+In the personal version shown here, the base underside has the ribbed texture and embossed **SAVETHECHICKEN** lettering, while the middle pedal lid carries the chicken logo in contrasting filament. The public file uses a blank lid instead — see [Customizing the lid](#customizing-the-lid).
 
 ---
 
