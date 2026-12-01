@@ -2,7 +2,7 @@
 
 > **Draft** — copy to `docs/kickpad.md` on the `kickpad` branch. Items marked `TODO` still need your real details. Image links use `../images/kickpad/...`, which is the correct path once the file is in `docs/`; the photos are staged locally in `images/kickpad/`.
 
-KickPad is a fully printed, three-pedal enclosure for the same electronics as the original foot pedal. It uses a **Raspberry Pi Pico 2 W**, and it runs the **same firmware and config apps** as the other builds — you choose the software path, not a different one.
+KickPad is a fully printed, three-pedal enclosure for the same electronics as the original foot pedal. Mine uses a **Raspberry Pi Pico 2 W**, but a Pico 2 W is only required if you want Bluetooth — that is, the **two-PC setup**, where one KickPad controls two computers at the same time. For a single PC, a Pico or Pico 2 works too. It runs the **same firmware and config apps** as the other builds — you choose the software path, not a different one.
 
 The original three-pedal pedal is still available and being redesigned separately. KickPad is an alternative enclosure/build, not a replacement.
 
