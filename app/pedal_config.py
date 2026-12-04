@@ -288,10 +288,10 @@ class App:
             self.status.set("No pedal found. Is it plugged in, with the new "
                             "boot.py and code.py?")
             return
-        if "bt" in hello.get("outputs", []):   # the Pico 2 W dual-PC pedal
+        if "bt" in hello.get("outputs", []):   # Pico 2 W dual-output firmware
             link.close()
-            self.status.set("This is a dual-PC (Pico 2 W) pedal. "
-                            "Use Pedal Config Dual instead.")
+            self.status.set("This pedal runs the Pico 2 W USB + Bluetooth firmware. "
+                            "Use Pedal Config Dual, even if you only use Bluetooth.")
             return
         self.link = link
         self.build_rows(hello["pedals"])
