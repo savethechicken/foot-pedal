@@ -37,7 +37,9 @@ jobs:
         run: python -m pip install pyserial pyinstaller
 
       - name: Build the .exe
-        run: python -m PyInstaller --onefile --windowed --name "Pedal Config" app/pedal_config.py
+        run: |
+          python -m PyInstaller --onefile --windowed --name "Pedal Config" app/pedal_config.py
+          python -m PyInstaller --onefile --windowed --name "Pedal Config Dual" app-dual/pedal_config_dual.py
 
       # Zip the CONTENTS of firmware/ (not the folder itself), so unzipping
       # gives boot.py, code.py and lib/ ready to drag onto CIRCUITPY.
@@ -51,14 +53,16 @@ jobs:
           name: release-files
           path: |
             dist/Pedal Config.exe
+            dist/Pedal Config Dual.exe
             dist/firmware.zip
 
-      - name: Attach both files to the new release
+      - name: Attach files to the new release
         if: github.event_name == 'release'
         uses: softprops/action-gh-release@v2
         with:
           files: |
             dist/Pedal Config.exe
+            dist/Pedal Config Dual.exe
             dist/firmware.zip
 
       # Manual run with a tag: add only firmware.zip, so an existing,
