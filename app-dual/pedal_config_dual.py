@@ -82,9 +82,17 @@ def apply_theme(root, dark, style=None):
     style.configure("TCombobox", fieldbackground=p["surface"],
                     foreground=p["fg"], background=p["surface"],
                     arrowcolor=p["fg"])
+    style.map("TCombobox",
+              fieldbackground=[("readonly", p["surface"]), ("disabled", p["bg"])],
+              foreground=[("readonly", p["fg"]), ("disabled", p["muted"])],
+              background=[("readonly", p["surface"]), ("active", p["select"])],
+              selectbackground=[("readonly", p["surface"]), ("!focus", p["surface"])],
+              selectforeground=[("readonly", p["fg"]), ("!focus", p["fg"])],
+              arrowcolor=[("disabled", p["muted"])])
     root.option_add("*TCombobox*Listbox.background", p["surface"])
     root.option_add("*TCombobox*Listbox.foreground", p["fg"])
     root.option_add("*TCombobox*Listbox.selectBackground", p["select"])
+    root.option_add("*TCombobox*Listbox.selectForeground", p["fg"])
     root.configure(bg=p["bg"])
 
 # Modifier keys: (label shown in the app, key name sent to the Pico)
